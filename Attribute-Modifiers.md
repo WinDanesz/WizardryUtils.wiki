@@ -4,7 +4,7 @@ All of these are a reimplementation of the spell modifiers of the Electroblob's 
 
 Attribute modifiers affect any spell casts, including wand, scroll, command, etc.
 
-All attributes are percent based, so for example, a boot which gives +20% potency would look like this:
+All attributes except for Mana Condensing are percent based, so for example, a boot that gives +20% potency would look like this:
 ```
 /give @p minecraft:leather_boots 1 0 {AttributeModifiers:[{AttributeName:"wizardryutils.SpellPotency",Name:"wizardryutils.SpellPotency",Slot:"feet",Amount:20,Operation:0,UUIDMost:20828,UUIDLeast:107233}]}
 ```
@@ -58,3 +58,10 @@ Increases (or decreases with a negative value) the duration of spells. Same effe
 | `wizardryutils.SpellCost` | -500 (%) | 500 (%) | 100 (%) |
 
 Increases (or decreases with a negative value) the mana cost of spells. There is no such scroll in the game, but wizard armour basically reduces the mana cost or elements. This modifier is generic, which means it applies to any element.
+
+## Mana Condensing
+| Name | Minimum Value | Maximum Value (Configurable) | Default Value |
+| - | - | - | - |
+| `wizardryutils.SpellCondensing` | -500 (mana) | 500 (mana) | 0 (mana) |
+
+Every 3 seconds, restores or drains the amount of mana from the items held both in the player's main and off-hand wand(s). Because mana is an integer and attributes are floats, fraction amounts are added up and are handled as a chance for -1/+1 mana depending on the sign of the number.

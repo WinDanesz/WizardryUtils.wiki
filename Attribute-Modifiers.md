@@ -16,7 +16,7 @@ Unfortunately the game will regardless mark negative attribute modifiers with re
 ## Spell Potency
 | Name | Minimum Value | Maximum Value (Configurable) | Default Value |
 | - | - | - | - |
-| `wizardryutils.SpellPotency` | -500 | 500 | 100 |
+| `wizardryutils.SpellPotency` | -500 (%) | 500 (%) | 100 (%) |
 
 Increases (or decreases with a negative value) the "strength" of spells.
 I intentionally said strength and not damage, because not all spells are affected by Potency and not all of them deal damage. If a spell was implemented in a way it utilizes Potency, it will be affected by this modifier. This usually means the damage of attacking spells, the healing amount of healing spells, the potion amplifier of some buff spells, etc.
@@ -24,7 +24,7 @@ I intentionally said strength and not damage, because not all spells are affecte
 ## Spell Blast
 | Name | Minimum Value | Maximum Value (Configurable) | Default Value |
 | - | - | - | - |
-| `wizardryutils.SpellBlast` | -500 | 500 | 100 |
+| `wizardryutils.SpellBlast` | -500 (%) | 500 (%) | 100 (%) |
 
 Increases (or decreases with a negative value) the effect radius of spells.
 This modifier scales the effect radius/blast radius of spells that make use of the modifier. Same effect as the [Wand Blast Upgrade Scroll](https://github.com/Electroblob77/Wizardry/wiki/Special-Wand-Upgrades#blast-upgrade).
@@ -32,7 +32,7 @@ This modifier scales the effect radius/blast radius of spells that make use of t
 ## Spell Range
 | Name | Minimum Value | Maximum Value (Configurable) | Default Value |
 | - | - | - | - |
-| `wizardryutils.SpellRange` | -500 | 500 | 100 |
+| `wizardryutils.SpellRange` | -500 (%) | 500 (%) | 100 (%) |
 
 Increases (or decreases with a negative value) the reach of spells.
 This modifier scales the effect range/reach of spells that make use of the modifier. Same effect as the [Wand Range Upgrade Scroll](https://github.com/Electroblob77/Wizardry/wiki/Special-Wand-Upgrades#range-upgrade).
@@ -40,14 +40,14 @@ This modifier scales the effect range/reach of spells that make use of the modif
 ## Spell Cooldown
 | Name | Minimum Value | Maximum Value (Configurable) | Default Value |
 | - | - | - | - |
-| `wizardryutils.SpellCooldown` | -500 | 500 | 100 |
+| `wizardryutils.SpellCooldown` | -500 (%) | 500 (%) | 100 (%) |
 
 Increases (or decreases with a negative value) the cooldown of spells. Same effect as the [Wand Cooldown Upgrade Scroll](https://github.com/Electroblob77/Wizardry/wiki/Special-Wand-Upgrades#cooldown-upgrade).
 
 ## Spell Duration
 | Name | Minimum Value | Maximum Value (Configurable) | Default Value |
 | - | - | - | - |
-| `wizardryutils.SpellDuration` | -500 | 500 | 100 |
+| `wizardryutils.SpellDuration` | -500 (%) | 500 (%) | 100 (%) |
 
 Increases (or decreases with a negative value) the duration of spells. Same effect as the [Wand Duration Upgrade Scroll](https://github.com/Electroblob77/Wizardry/wiki/Special-Wand-Upgrades#duration-upgrade).
 
@@ -55,6 +55,6 @@ Increases (or decreases with a negative value) the duration of spells. Same effe
 ## Spell Cost Reduction
 | Name | Minimum Value | Maximum Value (Configurable) | Default Value |
 | - | - | - | - |
-| `wizardryutils.SpellCost` | -500 | 500 | 100 |
+| `wizardryutils.SpellCost` | -500 (%) | 500 (%) | 100 (%) |
 
 Increases (or decreases with a negative value) the mana cost of spells. There is no such scroll in the game, but wizard armour basically reduces the mana cost or elements. This modifier is generic, which means it applies to any element.

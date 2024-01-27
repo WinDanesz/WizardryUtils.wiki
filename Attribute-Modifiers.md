@@ -67,8 +67,8 @@ Increases (or decreases with a negative value) the mana cost of spells. There is
 
 Every 3 seconds, restores or drains the amount of mana from the items held both in the player's main and off-hand wand(s). Because mana is an integer and attributes are floats, fraction amounts are added up and are handled as a chance for -1/+1 mana depending on the sign of the number.
 
-# Elemental spell modifiers
-WizardryUtils as of v1.2.0 also adds the following element-specific modifiers. They only apply their effect to their respective element. The modifiers without an element name detailed above apply to all elements.
+# Element-specific attribute modifiers for spells 
+WizardryUtils as of v1.2.0 also adds the following element-specific attribute modifiers. They only apply their effect to their respective element. The modifiers without an element name detailed above apply to all elements.
 ```
 attribute.name.wizardryutils.FireSpellPotency=Fire Spell Potency
 attribute.name.wizardryutils.FireSpellCost=Fire Spell Cost

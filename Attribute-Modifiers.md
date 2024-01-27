@@ -1,4 +1,5 @@
 # Description
+
 WizardryUtils currently registers 6 new [attribute modifiers](https://minecraft.fandom.com/wiki/Attribute) to the game.
 All of these are a reimplementation of the spell modifiers of the Electroblob's Wizardry mod, and their purpose is to create armor, tools, baubles, or whatever item you'd like with custom modifiers that can affect spells!
 
@@ -65,3 +66,50 @@ Increases (or decreases with a negative value) the mana cost of spells. There is
 | `wizardryutils.SpellCondensing` | -500 (mana) | 500 (mana) | 0 (mana) |
 
 Every 3 seconds, restores or drains the amount of mana from the items held both in the player's main and off-hand wand(s). Because mana is an integer and attributes are floats, fraction amounts are added up and are handled as a chance for -1/+1 mana depending on the sign of the number.
+
+# Elemental spell modifiers
+WizardryUtils as of v1.2.0 also adds the following element-specific modifiers. They only apply their effect to their respective element. The modifiers without an element name detailed above apply to all elements.
+```
+attribute.name.wizardryutils.FireSpellPotency=Fire Spell Potency
+attribute.name.wizardryutils.FireSpellCost=Fire Spell Cost
+attribute.name.wizardryutils.FireSpellDuration=Fire Spell Duration
+attribute.name.wizardryutils.FireSpellBlast=Fire Spell Blast
+attribute.name.wizardryutils.FireSpellRange=Fire Spell Range
+attribute.name.wizardryutils.FireSpellCooldown=Fire Spell Cooldown
+attribute.name.wizardryutils.IceSpellPotency=Ice Spell Potency
+attribute.name.wizardryutils.IceSpellCost=Ice Spell Cost
+attribute.name.wizardryutils.IceSpellDuration=Ice Spell Duration
+attribute.name.wizardryutils.IceSpellBlast=Ice Spell Blast
+attribute.name.wizardryutils.IceSpellRange=Ice Spell Range
+attribute.name.wizardryutils.IceSpellCooldown=Ice Spell Cooldown
+attribute.name.wizardryutils.LightningSpellPotency=Lightning Spell Potency
+attribute.name.wizardryutils.LightningSpellCost=Lightning Spell Cost
+attribute.name.wizardryutils.LightningSpellDuration=Lightning Spell Duration
+attribute.name.wizardryutils.LightningSpellBlast=Lightning Spell Blast
+attribute.name.wizardryutils.LightningSpellRange=Lightning Spell Range
+attribute.name.wizardryutils.LightningSpellCooldown=Lightning Spell Cooldown
+attribute.name.wizardryutils.NecromancySpellPotency=Necromancy Spell Potency
+attribute.name.wizardryutils.NecromancySpellCost=Necromancy Spell Cost
+attribute.name.wizardryutils.NecromancySpellDuration=Necromancy Spell Duration
+attribute.name.wizardryutils.NecromancySpellBlast=Necromancy Spell Blast
+attribute.name.wizardryutils.NecromancySpellRange=Necromancy Spell Range
+attribute.name.wizardryutils.NecromancySpellCooldown=Necromancy Spell Cooldown
+attribute.name.wizardryutils.EarthSpellPotency=Earth Spell Potency
+attribute.name.wizardryutils.EarthSpellCost=Earth Spell Cost
+attribute.name.wizardryutils.EarthSpellDuration=Earth Spell Duration
+attribute.name.wizardryutils.EarthSpellBlast=Earth Spell Blast
+attribute.name.wizardryutils.EarthSpellRange=Earth Spell Range
+attribute.name.wizardryutils.EarthSpellCooldown=Earth Spell Cooldown
+attribute.name.wizardryutils.SorcerySpellPotency=Sorcery Spell Potency
+attribute.name.wizardryutils.SorcerySpellCost=Sorcery Spell Cost
+attribute.name.wizardryutils.SorcerySpellDuration=Sorcery Spell Duration
+attribute.name.wizardryutils.SorcerySpellBlast=Sorcery Spell Blast
+attribute.name.wizardryutils.SorcerySpellRange=Sorcery Spell Range
+attribute.name.wizardryutils.SorcerySpellCooldown=Sorcery Spell Cooldown
+attribute.name.wizardryutils.HealingSpellPotency=Healing Spell Potency
+attribute.name.wizardryutils.HealingSpellCost=Healing Spell Cost
+attribute.name.wizardryutils.HealingSpellDuration=Healing Spell Duration
+attribute.name.wizardryutils.HealingSpellBlast=Healing Spell Blast
+attribute.name.wizardryutils.HealingSpellRange=Healing Spell Range
+attribute.name.wizardryutils.HealingSpellCooldown=Healing Spell Cooldown
+```

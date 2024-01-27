@@ -6,7 +6,7 @@ Attribute modifiers affect any spell casts, including wand, scroll, command, etc
 
 All attributes except for Mana Condensing are percent based, so for example, a boot that gives +20% potency would look like this:
 ```
-/give @p minecraft:leather_boots 1 0 {AttributeModifiers:[{AttributeName:"wizardryutils.SpellPotency",Name:"wizardryutils.SpellPotency",Slot:"feet",Amount:20,Operation:0,UUIDMost:20828,UUIDLeast:107233}]}
+/give @p minecraft:leather_boots 1 0 {AttributeModifiers:[{AttributeName:"wizardryutils.SpellPotency",Name:"wizardryutils.SpellPotency",Slot:"feet",Amount:0.2,Operation:1,UUIDMost:20828,UUIDLeast:107233}]}
 ```
 
 Some modifiers (cooldown and cost) are beneficial if they are negative and cause a disadvantage from the player's perpective if they are positive.
